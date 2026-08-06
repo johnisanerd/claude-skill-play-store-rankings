@@ -1,0 +1,30 @@
+{
+  "name": "claude-skill-play-store-rankings",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Play Store Rankings Tracker for App Keywords (ASO), powered by the Apify Google Play API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-play-store-rankings",
+      "source": "./apify-play-store-rankings",
+      "skills": "./",
+      "description": "Run one search per keyword per storefront and get the ranked app list with position, title, developer, rating, and package name. Successive runs become an ASO rank history for your app and every competitor, per country and language. Pay per result.",
+      "keywords": [
+        "play",
+        "store",
+        "rankings",
+        "apify",
+        "json",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
